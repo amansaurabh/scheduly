@@ -1,0 +1,195 @@
+{
+  "navbar": {
+    "logo": "Scheduly",
+    "features": "Features",
+    "pricing": "Pricing",
+    "login": "Login",
+    "tryFree": "Try free"
+  },
+  "hero": {
+    "title": "Schedule & Grow on Social Media,",
+    "titleHighlight": "effortlessly",
+    "description": "Scheduly helps you plan, create, and schedule content for Instagram, LinkedIn, Twitter, and YouTube — all from one dashboard.",
+    "startFreeTrial": "Start Free Trial",
+    "seePricing": "See Pricing"
+  },
+  "socialProof": {
+    "trustedBy": "Trusted by creators and teams publishing daily on"
+  },
+  "features": {
+    "title": "Features that scale your content",
+    "subtitle": "Powerful scheduling tools for modern creators and teams.",
+    "smartScheduling": {
+      "title": "Smart Scheduling",
+      "description": "Schedule posts across platforms in one go."
+    },
+    "aiSuggestions": {
+      "title": "AI Suggestions",
+      "description": "Get caption & hashtag suggestions instantly."
+    },
+    "unifiedDashboard": {
+      "title": "Unified Dashboard",
+      "description": "View all scheduled content at a glance."
+    }
+  },
+  "testimonials": {
+    "title": "Loved by early users",
+    "user1": {
+      "name": "Agreem Saini",
+      "role": "Influencer",
+      "quote": "Scheduly helped me stay consistent across platforms without stress."
+    },
+    "user2": {
+      "name": "Deekshitha Saurabh",
+      "role": "Marketing Manager",
+      "quote": "The clean UI and scheduling flow saved us hours every week."
+    },
+    "user3": {
+      "name": "Aman Saurabh",
+      "role": "Startup Founder",
+      "quote": "Finally, a simple tool that just works. Love the minimal design."
+    }
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "subtitle": "Start free. Upgrade only when you grow.",
+    "mostPopular": "MOST POPULAR",
+    "perMonth": "/mo",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "₹0",
+        "description": "Perfect for getting started",
+        "cta": "Get Started Free",
+        "features": [
+          "1 social account",
+          "5 scheduled posts / month",
+          "Basic scheduling",
+          "Email support"
+        ]
+      },
+      "starter": {
+        "name": "Starter",
+        "price": "₹99",
+        "description": "Best for creators",
+        "cta": "Start Free Trial",
+        "features": [
+          "3 social accounts",
+          "100 scheduled posts",
+          "Image uploads",
+          "Priority support"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "₹199",
+        "description": "For power users",
+        "cta": "Upgrade to Pro",
+        "features": [
+          "Unlimited accounts",
+          "Unlimited scheduling",
+          "AI captions & hashtags",
+          "Team access"
+        ]
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to schedule smarter with",
+    "titleHighlight": "Scheduly",
+    "button": "Start Your Free Trial"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": {
+      "freeToUse": {
+        "q": "Is Scheduly free to use?",
+        "a": "Yes, you can start with our free plan and upgrade anytime as you grow."
+      },
+      "platforms": {
+        "q": "Which platforms does Scheduly support?",
+        "a": "Instagram, LinkedIn, Twitter (X), and YouTube."
+      },
+      "scheduleInAdvance": {
+        "q": "Can I schedule posts in advance?",
+        "a": "Absolutely. You can schedule days or weeks ahead with ease."
+      },
+      "teams": {
+        "q": "Is this suitable for teams?",
+        "a": "Yes, Scheduly supports team workflows and collaboration."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {year} Scheduly. All rights reserved."
+  },
+  "dashboard": {
+    "header": {
+      "title": "Dashboard"
+    },
+    "sidebar": {
+      "overview": "Overview",
+      "posts": "Posts",
+      "calendar": "Calendar",
+      "analytics": "Analytics",
+      "settings": "Settings",
+      "user": {
+        "plan": "Free Plan"
+      }
+    },
+    "overview": {
+      "title": "Overview",
+      "stats": {
+        "scheduledPosts": "Scheduled Posts",
+        "thisWeek": "This Week",
+        "platforms": "Platforms"
+      },
+      "upcomingPosts": {
+        "title": "Upcoming posts"
+      }
+    },
+    "calendar": {
+      "title": "Calendar",
+      "subtitle": "Plan and visualize your content",
+      "header": {
+        "today": "Today",
+        "schedulePost": "Schedule post"
+      },
+      "emptyState": {
+        "title": "No posts scheduled yet",
+        "description": "Plan your content in advance and keep your social presence consistent across platforms.",
+        "cta": "Schedule your first post"
+      },
+      "cell": {
+        "today": "Today",
+        "addPost": "Add post",
+        "schedulePost": "Schedule post"
+      },
+      "weekDays": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      }
+    },
+    "posts": {
+      "title": "Posts",
+      "subtitle": "Manage and schedule your content",
+      "comingSoon": "Posts management coming soon..."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "subtitle": "Track your content performance",
+      "comingSoon": "Analytics dashboard coming soon..."
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage your account and preferences",
+      "comingSoon": "Settings panel coming soon..."
+    }
+  }
+}
+
